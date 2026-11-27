@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <main class="container">
+        <!-- icone -->
+        <div class="icone">
+            <img src="./imagens/logo.png" alt="icone da sister">
+        </div>
+        <h1> Bem-vindo aos Cursos de especialização</h1>
+        <p>para agendar o local para uma festa, por favor preencha o fórmulario abaixo</p>
+        <form id="formulario">
+
+            <!-- CAMPO DE NOME -->
+            <label for="nome">Nome completo: </label>
+            <input type="text" id="nome" placeholder="Digite seu nome aqui" required>
+
+            <!-- CAMPO DE EMAIL -->
+            <label for="email" id="email">Email:</label>
+            <input type="email" id="email" placeholder="Digite seu E-mail aqui" required>
+
+            <!-- CAMPO DE TELEFONE -->
+            <label for="telefone">Telefone:</label>
+            <input type="tel" placeholder="Ex: (11) 95845-8873" id="telefone" required>
+
+            <label for="">Qual curso te interessa?</label>
+            <select id="festa">
+                <option value="">Selecione uma das opções</option>
+                <option value="anivesário">Desenvolvimento web</option>
+                <option value="comemoração">Cyber Segurity</option>
+                <option value="casamento">Anàlise de Dados</option>
+                <option value=""></option>
+
+            </select>
+
+            <!-- CAMPO DE OBSEVAÇÕES -->
+            <label for="mensagem">Observações:</label>
+            <textarea id="mensagem" placeholder="Digite sua mensagem"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+    </main>
+    <script src="./main.js">
+
+    </script>
+    
+</body>
+</html>
